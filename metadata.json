@@ -1,0 +1,6 @@
+{
+  "name": "AutoTube Studio",
+  "description": "Automated YouTube video generation and publishing pipeline using Gemini, n8n + Google Cloud TTS, Vertex AI Veo 3.1, FFmpeg, and YouTube Data API v3.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
